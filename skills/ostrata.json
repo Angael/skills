@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "skills": {
+    "adhd": {
+      "tags": [
+        "shared"
+      ]
+    },
+    "analytics": {
+      "tags": [
+        "private"
+      ]
+    },
+    "bro": {
+      "tags": [
+        "shared"
+      ]
+    },
+    "chrome-extension": {
+      "tags": [
+        "private"
+      ]
+    },
+    "dokploy": {
+      "tags": [
+        "private"
+      ]
+    },
+    "great": {
+      "tags": [
+        "shared"
+      ]
+    },
+    "grill-me": {
+      "tags": [
+        "shared"
+      ]
+    },
+    "refactors": {
+      "tags": [
+        "shared"
+      ]
+    },
+    "sync": {
+      "tags": [
+        "shared"
+      ]
+    }
+  }
+}
